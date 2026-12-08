@@ -1,0 +1,6 @@
+{
+  "allowedMaterials": "#irons_jewelry:metal",
+  "baseTextureLocation": "bangles:item/base/gaudy_bracelet",
+  "descriptionId": "part.bangles.gaudy_bracelet",
+  "paletteKey": "irons_jewelry:palettes/gold"
+}

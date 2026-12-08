@@ -1,0 +1,29 @@
+{
+  "type": "bangles:anklet",
+  "descriptionId": "pattern.bangles.jeweled_anklets",
+  "partForQuality": "bangles:jeweled_anklet",
+  "parts": [
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:attribute_bonus"
+        }
+      ],
+      "drawOrder": 0,
+      "id": "bangles:jeweled_anklet",
+      "materialCost": 5
+    },
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:attribute_bonus",
+          "qualityMultiplier": 0.75
+        }
+      ],
+      "drawOrder": 1,
+      "id": "bangles:gem_anklet",
+      "materialCost": 2
+    }
+  ],
+  "unlockedByDefault": false
+}

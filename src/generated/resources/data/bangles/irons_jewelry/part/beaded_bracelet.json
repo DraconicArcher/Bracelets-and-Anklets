@@ -1,0 +1,6 @@
+{
+  "allowedMaterials": "#irons_jewelry:metal",
+  "baseTextureLocation": "bangles:item/base/beaded_bracelet",
+  "descriptionId": "part.bangles.beaded_bracelet",
+  "paletteKey": "irons_jewelry:palettes/gold"
+}

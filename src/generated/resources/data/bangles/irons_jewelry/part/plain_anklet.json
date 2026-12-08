@@ -1,0 +1,6 @@
+{
+  "allowedMaterials": "#irons_jewelry:metal",
+  "baseTextureLocation": "bangles:item/base/plain_anklet",
+  "descriptionId": "part.bangles.plain_anklet",
+  "paletteKey": "irons_jewelry:palettes/gold"
+}

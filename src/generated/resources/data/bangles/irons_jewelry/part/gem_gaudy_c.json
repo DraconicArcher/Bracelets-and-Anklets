@@ -1,0 +1,6 @@
+{
+  "allowedMaterials": "#irons_jewelry:gem",
+  "baseTextureLocation": "bangles:item/base/gem_gaudy_c",
+  "descriptionId": "part.bangles.gem_gaudy_c",
+  "paletteKey": "irons_jewelry:palettes/diamond"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "bangles:bracelet",
+  "descriptionId": "pattern.bangles.plain_bangles",
+  "partForQuality": "bangles:plain_bangle",
+  "parts": [
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_take_damage_bonus"
+        }
+      ],
+      "drawOrder": 0,
+      "id": "bangles:plain_bangle",
+      "materialCost": 5
+    }
+  ],
+  "qualityMultiplier": 0.75
+}

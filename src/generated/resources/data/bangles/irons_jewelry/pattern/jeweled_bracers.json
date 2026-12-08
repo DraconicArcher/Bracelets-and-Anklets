@@ -1,0 +1,46 @@
+{
+  "type": "bangles:bracelet",
+  "descriptionId": "pattern.bangles.jeweled_bracers",
+  "partForQuality": "bangles:jeweled_bracer",
+  "parts": [
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:effect_immunity_bonus"
+        }
+      ],
+      "drawOrder": 0,
+      "id": "bangles:jeweled_bracer",
+      "materialCost": 8
+    },
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_attack_bonus",
+          "cooldown": {
+            "base": 20.0,
+            "scalar": 0.0
+          },
+          "parameterValue": {
+            "irons_jewelry:action": {
+              "action": {
+                "type": "irons_jewelry:apply_damage",
+                "amount": {
+                  "base": 1.0,
+                  "scalar": 0.5
+                },
+                "damageType": "minecraft:magic"
+              },
+              "targetSelf": false
+            }
+          }
+        }
+      ],
+      "drawOrder": 1,
+      "id": "bangles:gem_bracer",
+      "materialCost": 3
+    }
+  ],
+  "qualityMultiplier": 0.75,
+  "unlockedByDefault": false
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bangles:item/jeweled_anklet",
+    "layer1": "bangles:item/gem_anklet"
+  }
+}
+

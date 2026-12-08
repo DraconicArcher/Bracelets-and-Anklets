@@ -1,0 +1,6 @@
+{
+  "allowedMaterials": "#irons_jewelry:metal",
+  "baseTextureLocation": "bangles:item/base/jeweled_bracer",
+  "descriptionId": "part.bangles.jeweled_bracer",
+  "paletteKey": "irons_jewelry:palettes/gold"
+}

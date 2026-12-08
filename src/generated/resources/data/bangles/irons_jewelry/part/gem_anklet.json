@@ -1,0 +1,6 @@
+{
+  "allowedMaterials": "#irons_jewelry:gem",
+  "baseTextureLocation": "bangles:item/base/gem_anklet",
+  "descriptionId": "part.bangles.gem_anklet",
+  "paletteKey": "irons_jewelry:palettes/diamond"
+}

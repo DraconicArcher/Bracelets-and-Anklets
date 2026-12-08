@@ -1,0 +1,17 @@
+{
+  "type": "bangles:anklet",
+  "descriptionId": "pattern.bangles.plain_anklets",
+  "partForQuality": "bangles:plain_anklet",
+  "parts": [
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_projectile_hit_bonus"
+        }
+      ],
+      "drawOrder": 0,
+      "id": "bangles:plain_anklet",
+      "materialCost": 4
+    }
+  ]
+}

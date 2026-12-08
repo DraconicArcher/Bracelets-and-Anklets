@@ -1,0 +1,33 @@
+{
+  "type": "bangles:bracelet",
+  "descriptionId": "pattern.bangles.jeweled_bangles",
+  "partForQuality": "bangles:jeweled_bangle",
+  "parts": [
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:effect_immunity_bonus"
+        }
+      ],
+      "drawOrder": 0,
+      "id": "bangles:jeweled_bangle",
+      "materialCost": 6
+    },
+    {
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:effect_on_hit_bonus",
+          "cooldown": {
+            "base": 200.0,
+            "scalar": 1.0
+          }
+        }
+      ],
+      "drawOrder": 1,
+      "id": "bangles:gem_bangle",
+      "materialCost": 2
+    }
+  ],
+  "qualityMultiplier": 1.5,
+  "unlockedByDefault": false
+}
